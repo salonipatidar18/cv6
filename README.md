@@ -17,7 +17,8 @@ Each practical includes theoretical concepts, Python implementation, visual resu
 - Pixel intensity values.
 
 **Grayscale Formula:**
-        "Gray = 0.299R + 0.587G + 0.114B"
+
+       ``` "Gray = 0.299R + 0.587G + 0.114B" ```
 
 ### Practical 2: RGB Channel Extraction and Visualization
 
@@ -45,7 +46,8 @@ Each practical includes theoretical concepts, Python implementation, visual resu
 - Comparison of thresholding techniques.
 
 **Image Negative Formula:**
-       "Negative = 255 - Grayscale"
+
+     ```  "Negative = 255 - Grayscale"  ```
 
 ### Practical 4: Geometric Image Transformations
 
@@ -74,7 +76,7 @@ Each practical includes theoretical concepts, Python implementation, visual resu
 | Google Colab | Development environment |
 
 ## Repository Structure
-
+```
 Computer-Vision-Practicals/
 │
 ├── Practical1/
@@ -104,3 +106,5 @@ Computer-Vision-Practicals/
 │   └── 03_astronaut.png
 │
 └── README.md
+```
+
